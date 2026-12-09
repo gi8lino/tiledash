@@ -33,7 +33,7 @@ GOLANGCI_LINT = $(LOCALBIN)/golangci-lint
 
 ## Tool Versions
 # renovate: datasource=github-releases depName=golangci/golangci-lint
-GOLANGCI_LINT_VERSION ?= v2.15.0
+GOLANGCI_LINT_VERSION ?= v2.16.0
 # renovate: datasource=npm depName=bootstrap
 BOOTSTRAP_VERSION ?= 5.3.9
 # renovate: datasource=github-releases depName=tristen/tablesort
