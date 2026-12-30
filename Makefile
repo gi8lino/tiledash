@@ -37,7 +37,7 @@ GOLANGCI_LINT_VERSION ?= v2.16.0
 # renovate: datasource=npm depName=bootstrap
 BOOTSTRAP_VERSION ?= 5.3.9
 # renovate: datasource=github-releases depName=tristen/tablesort
-TABLESORT_VERSION ?= 5.8.1
+TABLESORT_VERSION ?= 5.9.0
 
 .PHONY: test cover clean update patch minor major tag
 
